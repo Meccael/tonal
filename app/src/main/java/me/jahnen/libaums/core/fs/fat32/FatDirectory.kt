@@ -70,8 +70,7 @@ internal constructor(
      * directories.
      *
      *
-     * All items are stored in lower case because a FAT32 fs is not case
-     * sensitive.
+     * All items are stored in lower case because a FAT32 fs is not case-sensitive.
      */
     private val lfnMap: MutableMap<String, FatLfnDirectoryEntry>
     /**
@@ -131,7 +130,7 @@ internal constructor(
             chain = ClusterChain(entry!!.startCluster, blockDevice, fat, bootSector)
         }
 
-        // entries is allocated here
+        // entries are allocated here
         // an exception will be thrown if entries is used before the directory has been initialised
         // use of uninitialised entries can lead to data loss!
         if (entries == null) {
@@ -139,7 +138,7 @@ internal constructor(
         }
 
         // only read entries if we have no entries
-        // otherwise newly created directories (. and ..) will read trash data
+        // otherwise newly created directories (. and .) will read trash data
         if (entries!!.size == 0 && !hasBeenInited) {
             readEntries()
         }
@@ -346,7 +345,7 @@ internal constructor(
         val result = FatDirectory(fs, blockDevice, fat, bootSector, entry, this)
         result.hasBeenInited = true
 
-        result.entries = ArrayList() // initialise entries before adding sub-directories
+        result.entries = ArrayList() // initialise entries before adding subdirectories
 
         // first create the dot entry which points to the dir just created
         val dotEntry = FatLfnDirectoryEntry(null, ShortName(".", ""))
@@ -473,7 +472,7 @@ internal constructor(
     }
 
     /**
-     * This method moves an long filename entry currently stored in THIS
+     * This method moves a long filename entry currently stored in THIS
      * directory to the destination which also must be a directory.
      *
      *

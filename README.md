@@ -27,6 +27,19 @@ Screenshots use generated sample covers and placeholder titles.
 
 Landscape: [Home](docs/screenshots/home-landscape.png), [Albums](docs/screenshots/albums-landscape.png), [Settings](docs/screenshots/settings-landscape.png)
 
+## Download and install
+
+Signed APKs are on the [Releases page](https://github.com/Meccael/tonal/releases). They are not stored in the repository itself.
+
+1. Download the latest `Tonal-x.y.apk` from the newest release.
+2. Optional: check it against the SHA-256 checksum in the release notes (in PowerShell, `Get-FileHash Tonal-1.0.apk -Algorithm SHA256`; on Linux or macOS, `sha256sum Tonal-1.0.apk`).
+3. Open the file on your phone and allow your browser or file manager to install apps when Android asks.
+4. On first start, allow access to your music. Notification and phone-state permissions are optional.
+
+Requires Android 7.0 (API 24) or newer. Updates install over the previous version, because every release is signed with the same key. If you installed a debug build you made yourself, uninstall it first.
+
+Prefer to build it yourself? See [Building](#building).
+
 ## What Tonal is
 
 Minima Player was a small, elegant player built around a vinyl-style interface. When it stopped launching on modern Android, I rebuilt the project from its decompiled sources, brought it up to date with the current Android toolchain, and then started adding the features and the look I wanted. Tonal is the result.
@@ -168,6 +181,6 @@ Tonal's own code, artwork and text are released under the [MIT License](LICENSE)
 
 Tonal is an unofficial fork. The original app has been abandoned for years and Minima Player's author could not be reached for permission, so this is published in good faith with full credit. If you are BKR APPS or a rights holder and want something changed or removed, please get in touch and it will be handled promptly.
 
-There is no prebuilt APK here. Build it yourself with Android Studio or `./gradlew assembleDebug`. On newer Android versions, installing apps you built yourself may need a free developer account or the "install unverified apps" flow in system settings.
+Prebuilt, signed APKs are published on the Releases page. You can also build Tonal yourself; see [Building](#building).
 
 Tonal is provided as is, without warranty. It is a personal, non-commercial project.

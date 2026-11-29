@@ -20,3 +20,6 @@ latest_logcat.txt
 usb.txt
 drive.txt
 *.zip
+
+# Release signing: never commit
+keystore.properties

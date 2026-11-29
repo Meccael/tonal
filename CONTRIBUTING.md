@@ -24,7 +24,7 @@ only the feature. Small, focused ideas are easier to act on.
 
 - Android Studio with a recent Android Gradle Plugin, or `./gradlew assembleDebug`.
 - Java 17, `minSdk` 24, `compileSdk`/`targetSdk` 37.
-- There is no prebuilt APK in this repository.
+- Signed APKs are published on the Releases page, not stored in the repository. Please do not commit APKs or signing keys.
 
 ## Pull requests
 
